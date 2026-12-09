@@ -1,0 +1,7 @@
+{
+  "safe": true,
+  "riskLevel": "low",
+  "violations": [],
+  "engine": "heuristic",
+  "latencyMs": 27
+}

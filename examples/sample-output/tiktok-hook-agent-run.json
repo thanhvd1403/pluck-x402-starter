@@ -1,0 +1,83 @@
+{
+  "generatedAt": "2026-12-09T07:55:23.715Z",
+  "productUrl": "https://plucklive.com/for/skincare",
+  "winner": "I compared three matchas at $34 and this is the one that foams",
+  "product": {
+    "title": "Pluck for Skincare & Serums | Interactive AI TikTok Shop Host",
+    "priceUsd": 29,
+    "currency": "USD",
+    "variants": 1,
+    "facts": [
+      "24/7 AI video hosts that answer skincare ingredient questions live.",
+      "Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos."
+    ]
+  },
+  "hookRanking": [
+    {
+      "hook": "I compared three matchas at $34 and this is the one that foams",
+      "score": 0.44,
+      "verdict": "weak",
+      "engine": "gemini-decision-1"
+    },
+    {
+      "hook": "This is what 3 grams of ceremonial matcha actually looks like",
+      "score": 0.27,
+      "verdict": "weak",
+      "engine": "gemini-decision-1"
+    },
+    {
+      "hook": "Stop buying bitter brown matcha before you watch this 3-second test",
+      "score": 0.25,
+      "verdict": "weak",
+      "engine": "gemini-decision-1"
+    }
+  ],
+  "compliance": {
+    "safe": true,
+    "riskLevel": "low",
+    "violations": [],
+    "engine": "heuristic",
+    "latencyMs": 21
+  },
+  "script": {
+    "hooks": [
+      "Stop scrolling if you still struggle with pluck for skincare & serums | interactive ai tiktok shop host, watch this 3-second test.",
+      "I tested Pluck for Skincare & Serums | Interactive AI TikTok Shop Host live on camera so you do not waste money on hype.",
+      "Look closely at Pluck for Skincare & Serums | Interactive AI TikTok Shop Host right here before you buy anything else today."
+    ],
+    "shots": [
+      {
+        "time": "0-3s",
+        "visual": "Extreme macro close-up of texture or primary proof moment in bright daylight.",
+        "spoken": "Stop scrolling if you have been eyeing Pluck for Skincare & Serums | Interactive AI TikTok Shop Host, watch what happens right up close.",
+        "caption": "Watch this 3-second proof test"
+      },
+      {
+        "time": "3-10s",
+        "visual": "Host holds product at chest height and demonstrates real scale and tactile quality.",
+        "spoken": "Most options look good in ads and disappoint in person. Here is the exact build and real feel for first-time buyers.",
+        "caption": "Real texture and honest scale"
+      },
+      {
+        "time": "10-22s",
+        "visual": "Quick cut to the top buyer objection solved directly on screen.",
+        "spoken": "The number one question people ask is whether it holds up daily. Focus on visual proof and objection handling and you see the difference immediately.",
+        "caption": "Answers the top buyer doubt"
+      },
+      {
+        "time": "22-30s",
+        "visual": "Clean product hero shot with price tag and fast shipping note.",
+        "spoken": "Tap the orange cart or ask the live host in bio if you want sizing or shipping details before checkout.",
+        "caption": "Tap cart or ask live host"
+      }
+    ]
+  },
+  "paidRail": {
+    "endpoint": "/api/x402/product-pack",
+    "httpStatus": 402,
+    "priceUsd": 0.05,
+    "network": "eip155:8453",
+    "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "note": "402 is expected: this starter kit never signs or moves funds by itself."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "sourceUrl": "https://plucklive.com/for/skincare",
+  "title": "Pluck for Skincare & Serums | Interactive AI TikTok Shop Host",
+  "priceUsd": 29,
+  "croScore": 42,
+  "missingTrustSignals": [
+    "No verified user reviews or case studies from skincare brands",
+    "Lack of live interactive product demo on the landing page",
+    "Missing clear guarantee or refund policy for trial",
+    "No security badges or uptime SLAs for 24/7 hosting"
+  ],
+  "topObjections": [
+    "Will the AI hallucinate wrong skincare facts and ruin my brand reputation?",
+    "Is it too complicated to set up with my existing Shopify store?",
+    "Will TikTok ban my account for using an AI host?",
+    "Does the AI sound robotic or actually human?"
+  ],
+  "rewrittenHooks": [
+    "Stop wasting thousands on UGC creators when this AI sells your skincare 24/7.",
+    "Watch how this AI answers brutal skincare ingredient questions live without hallucinating.",
+    "Why top TikTok beauty brands are firing their livestreamers for this AI tool."
+  ],
+  "quickWins": [
+    "Add a prominent 30-day money-back guarantee badge near the checkout button",
+    "Embed a 15-second video showing the AI answering a tough customer question",
+    "Display real-time sales ticker or active store counter above the fold"
+  ],
+  "recommendedHostOpening": "Hey bestie, tired of spending all day answering the same skincare questions in your TikTok live chat while sales flatline? Watch this."
+}

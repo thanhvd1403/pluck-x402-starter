@@ -1,0 +1,15 @@
+{
+  "product": "Uji Matcha",
+  "objection": "Is it bitter",
+  "cameraCue": "closeup",
+  "repliesEn": [
+    "It has a naturally smooth taste with zero harsh bitterness.",
+    "True Uji matcha is known for its mild and balanced earthy notes.",
+    "If whisked properly with warm water, it finishes very clean."
+  ],
+  "repliesFr": [
+    "Il offre une saveur douce sans amertume agressive.",
+    "C'est un matcha authentique aux notes végétales bien équilibrées."
+  ],
+  "closingPrompt": "Drop your questions in the chat and let us know how you like to prepare yours."
+}

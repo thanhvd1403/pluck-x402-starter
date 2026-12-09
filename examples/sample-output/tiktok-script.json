@@ -1,0 +1,34 @@
+{
+  "product": "Uji Matcha",
+  "hooks": [
+    "Most matcha looks like pond water because you are buying culinary garbage.",
+    "Stop wasting twelve dollars at the coffee shop for brown bitter matcha."
+  ],
+  "shots": [
+    {
+      "time": "0:00-0:05",
+      "visual": "Extreme macro close-up of vibrant neon green Uji matcha powder sifting into a traditional ceramic bowl.",
+      "spoken": "If your matcha isn't neon green, you are drinking literal dirt.",
+      "caption": "NEON GREEN ONLY"
+    },
+    {
+      "time": "0:05-0:12",
+      "visual": "Whisking the powder with a bamboo chasen until a thick, velvety microfoam forms on top.",
+      "spoken": "This is single origin Uji matcha. Zero bitterness. Just pure smooth umami flavor.",
+      "caption": "Zero bitterness"
+    },
+    {
+      "time": "0:12-0:22",
+      "visual": "Pouring oat milk over ice in a glass, then slowly floating the bright green matcha on top.",
+      "spoken": "I used to think making it at home was too hard. But this dissolves instantly without any clumps.",
+      "caption": "No clumps ever"
+    },
+    {
+      "time": "0:22-0:30",
+      "visual": "Taking a sip, smiling at the camera, and holding up the tin pouch.",
+      "spoken": "It is half the price of your daily latte and tastes ten times better. Grab yours below.",
+      "caption": "Save money at home"
+    }
+  ],
+  "cta": "Tap the orange shopping cart below to get authentic Uji matcha delivered to your door."
+}
